@@ -1,0 +1,27 @@
+.anime_list {
+  padding: 20px 30px;
+  margin-bottom: 40px;
+}
+
+.anime_list_header {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--card_border);
+}
+
+.anime_list_heading {
+  font-size: 24px;
+  color: var(--heading_color);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.anime_list_fs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
